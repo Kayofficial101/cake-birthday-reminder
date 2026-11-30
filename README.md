@@ -15,7 +15,6 @@ I built Cake with Claude after setting out the reminder rules I needed for close
 - Reschedules reminders after a phone restart
 - Handles February 29 birthdays with a configurable policy
 - Exports and imports a local backup
-- Stores everything on-device
 
 ## Tech stack
 
@@ -30,10 +29,12 @@ I built Cake with Claude after setting out the reminder rules I needed for close
 
 [Download Cake v1.0](Cake-v1.0.apk). Android may ask you to allow installation from your browser or file manager because this is a personal APK rather than a Play Store release.
 
+On Android 13 or later, allow Cake to send notifications for birthday reminders. On Android 14 or later, check Cake's full-screen notification access if you want alarms to open over the lock screen. [Android notification permissions](https://developer.android.com/develop/ui/compose/notifications/notification-permission) · [Full-screen alarm access](https://developer.android.com/about/versions/14/behavior-changes-14#secure-fsi)
+
 ## Prompt given to Claude
 
 [Read the complete prompt](PROMPT.md)
 
 ## Privacy
 
-Cake stores birthday data locally. It does not require an account or internet access.
+Cake saves birthday data on your phone and works without an account or internet access. If system backups are enabled on your phone, Android may include Cake's app data in those backups. [How Android Auto Backup works](https://developer.android.com/identity/data/autobackup)
